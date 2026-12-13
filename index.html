@@ -109,8 +109,8 @@ gtag('config', 'G-6BH5BCFHKP', { 'anonymize_ip': true});
 <h3 class="anchored" data-anchor-id="selected-working-projects"><span class="section-heading">Selected Working Projects</span></h3>
 <ul>
 <li><a href="files/paper/physician-financial-health.pdf"><strong>Does Physicians’ Financial Health Affect Medical Treatment and Patient Outcomes?</strong></a> <br> conditionally accepted, <strong><em>American Economic Journal: Economic Policy</em></strong></li>
-<li><a href=""><strong>Agreeing to Disagree: Political Partisanship and Team Performance in Healthcare</strong></a> <br> with Haizhen Lin and Jia Xiang</li>
-<li><a href=""><strong>Black Lives Matter in Hospitals</strong></a> <br> with Haizhen Lin and Jia Xiang</li>
+<li><a href="#partisan-teams" id="partisan-teams"><strong>Agreeing to Disagree: Political Partisanship and Team Performance in Healthcare</strong></a> <br> with Haizhen Lin and Jia Xiang</li>
+<li><a href="#blm-hospitals" id="blm-hospitals"><strong>Black Lives Matter in Hospitals</strong></a> <br> with Haizhen Lin and Jia Xiang</li>
 </ul>
 </section>
 <section id="publications" class="level3">
@@ -199,7 +199,7 @@ gtag('config', 'G-6BH5BCFHKP', { 'anonymize_ip': true});
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.yanhaowang\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

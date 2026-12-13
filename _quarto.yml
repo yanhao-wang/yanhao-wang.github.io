@@ -5,6 +5,7 @@ project:
     - "index.qmd"
 
 website:
+  site-url: "https://www.yanhaowang.com"
   title: "Yanhao Wang"
   favicon: ""
   navbar: false
