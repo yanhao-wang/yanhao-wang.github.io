@@ -33,9 +33,9 @@ I am an Assistant Professor of Business Economics at the Alberta School of Busin
 
 - [**Does Physicians' Financial Health Affect Medical Treatment and Patient Outcomes?**](files/paper/physician-financial-health.pdf)
 <br> conditionally accepted, ***American Economic Journal: Economic Policy***
-- [**Agreeing to Disagree: Political Partisanship and Team Performance in Healthcare**]()
+- [**Agreeing to Disagree: Political Partisanship and Team Performance in Healthcare**](#partisan-teams){#partisan-teams}
 <br> with Haizhen Lin and Jia Xiang 
-- [**Black Lives Matter in Hospitals**]()
+- [**Black Lives Matter in Hospitals**](#blm-hospitals){#blm-hospitals}
 <br> with Haizhen Lin and Jia Xiang 
 
 
